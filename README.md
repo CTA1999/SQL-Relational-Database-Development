@@ -1,6 +1,4 @@
-# SQL-Relational-Database-Development
-
-# School Database Management and Analytics
+# School Database
 
 ## Project Overview
 
